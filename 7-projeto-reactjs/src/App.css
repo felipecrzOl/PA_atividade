@@ -1,0 +1,107 @@
+:root {
+  --text: #f6f0dc;
+  --text-h: #fff3bd;
+  --bg: #072a3a;
+  --border: rgba(255, 243, 189, 0.2);
+  --code-bg: #103c4c;
+  --accent: #f4c542;
+  --accent-bg: rgba(244, 197, 66, 0.14);
+  --accent-border: rgba(244, 197, 66, 0.65);
+  --social-bg: rgba(255, 243, 189, 0.08);
+  --shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+  --sans: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --heading: Georgia, 'Times New Roman', serif;
+
+  color-scheme: dark;
+  background: var(--bg);
+}
+
+body {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(28, 111, 130, 0.45), transparent 55%),
+    linear-gradient(180deg, #0b4052 0%, #072a3a 58%, #041d2a 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  width: min(100% - 32px, 1126px);
+  min-height: 100svh;
+  border: 0;
+  border-inline: 1px solid var(--border);
+  box-shadow: 0 0 80px rgba(0, 0, 0, 0.22);
+}
+
+#root h1 {
+  color: var(--text-h);
+  font-family: var(--heading);
+  font-weight: 800;
+  text-shadow: 0 4px 0 #8e342b, 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+#root > h1 {
+  position: relative;
+  margin: 48px 24px 20px;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+#root > h1::after {
+  display: block;
+  width: 96px;
+  height: 5px;
+  margin: 18px auto 0;
+  border-radius: 999px;
+  background: #d94b3d;
+  content: '';
+}
+
+#root > p {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+  background: rgba(4, 29, 42, 0.72);
+  box-shadow: var(--shadow);
+  color: #e6e1d1;
+  line-height: 1.8;
+  text-align: left;
+}
+
+footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  border-top: 1px solid var(--border);
+  background: rgba(3, 21, 31, 0.72);
+  color: #c5d2d2;
+  font-size: 0.88rem;
+}
+
+footer p + p {
+  margin-top: 4px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  #root {
+    width: 100%;
+    border: 0;
+  }
+
+  #root > h1 {
+    margin: 36px 16px 18px;
+  }
+
+  #root > p {
+    margin: 0 16px 36px;
+    padding: 22px;
+  }
+}
