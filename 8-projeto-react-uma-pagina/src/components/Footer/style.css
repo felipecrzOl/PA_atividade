@@ -1,0 +1,68 @@
+footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 32px;
+  min-height: 112px;
+  padding: 24px clamp(24px, 6vw, 76px);
+  color: #fff;
+  background:
+    repeating-linear-gradient(120deg, transparent 0 28px, rgba(255, 255, 255, 0.025) 28px 30px),
+    linear-gradient(90deg, var(--gov-green-dark) 0 34%, var(--gov-blue) 34% 74%, var(--jojo-purple-dark) 74% 100%);
+  border-top: 7px solid var(--jojo-gold);
+  box-shadow: 0 -10px 30px rgba(31, 15, 67, 0.12);
+}
+
+footer::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -80px;
+  bottom: -110px;
+  width: 230px;
+  height: 230px;
+  border: 18px solid rgba(246, 201, 69, 0.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(237, 93, 202, 0.07);
+}
+
+footer p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+footer p:first-child {
+  font-size: 0.92rem;
+  letter-spacing: 0.025em;
+}
+
+footer p:first-child::before {
+  content: "✦";
+  margin-right: 10px;
+  color: var(--gov-yellow);
+}
+
+footer p:last-child {
+  padding: 8px 13px;
+  font-family: Impact, "Arial Black", var(--sans);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 3px solid var(--gov-yellow);
+  background: rgba(7, 27, 70, 0.42);
+  box-shadow: 5px 5px 0 var(--jojo-purple);
+  transform: skewX(-5deg);
+}
+
+@media (max-width: 600px) {
+  footer {
+    justify-content: center;
+    text-align: center;
+  }
+}

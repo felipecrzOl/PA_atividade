@@ -1,0 +1,115 @@
+header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 164px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 36px;
+  color: white;
+  background:
+    linear-gradient(112deg, transparent 0 21%, rgba(246, 201, 69, 0.10) 21% 22%, transparent 22%),
+    radial-gradient(circle at 74% 130%, transparent 0 90px, rgba(255, 255, 255, 0.09) 91px 93px, transparent 94px),
+    linear-gradient(115deg, var(--gov-green-dark) 0 18%, var(--gov-blue) 18% 68%, var(--jojo-purple-dark) 68% 100%);
+  border-top: 9px solid var(--gov-yellow);
+  border-bottom: 7px solid var(--jojo-gold);
+  box-shadow: 0 12px 34px rgba(31, 15, 67, 0.28);
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -170px auto auto -180px;
+  width: 510px;
+  height: 510px;
+  border: 22px solid rgba(246, 201, 69, 0.18);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 34px rgba(141, 53, 200, 0.10),
+    0 0 0 70px rgba(255, 255, 255, 0.05);
+}
+
+header::after {
+  content:"";
+  position: absolute;
+  z-index: -1;
+  right: -45px;
+  top: -110px;
+  width: 230px;
+  height: 410px;
+  background: repeating-linear-gradient(125deg, transparent 0 18px, rgba(255, 241, 168, 0.12) 18px 21px);
+  transform: rotate(14deg);
+}
+
+header h1 {
+  position: relative;
+  max-width: 980px;
+  margin: 0;
+  font-family: Impact, "Arial Black", var(--sans);
+  font-size: clamp(2.2rem, 5.8vw, 4.7rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: 0.035em;
+  text-align: center;
+  text-transform: uppercase;
+  transform: skewX(-5deg);
+  -webkit-text-stroke: 1px var(--jojo-gold-light);
+  text-shadow:
+    4px 4px 0 var(--jojo-purple),
+    8px 8px 0 var(--jojo-purple-dark),
+    12px 12px 0 rgba(0, 0, 0, 0.24);
+}
+
+header h1::before,
+header h1::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 92px;
+  height: 7px;
+  transform: translateX(-50%) skewX(-35deg);
+}
+
+header h1::before {
+  top: -20px;
+  background: var(--jojo-pink);
+  box-shadow: -105px 0 0 rgba(255, 255, 255, 0.72);
+}
+
+header h1::after {
+  bottom: -25px;
+  background: var(--gov-yellow);
+  box-shadow: 105px 0 0 var(--jojo-purple);
+}
+
+@media (max-width: 600px) {
+  header {
+    min-height: 126px;
+    padding: 25px 16px;
+  }
+
+  header h1 {
+    font-size: 2.1rem;
+  }
+
+  header h1::before {
+    top: -16px;
+  }
+
+  header h1::after {
+    bottom: -18px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  header h1 {
+    animation: title-arrive 700ms cubic-bezier(.2,.9,.2,1) both;
+  }
+
+  @keyframes title-arrive {
+    from { opacity: 0; transform: skewX(-5deg) scale(0.86); }
+    to { opacity: 1; transform: skewX(-5deg) scale(1); }
+  }
+}

@@ -1,0 +1,77 @@
+:root {
+  --gov-green: #135e37;
+  --gov-green-dark: #07351f;
+  --gov-blue: #071b46;
+  --gov-yellow: #ffdf00;
+  --jojo-gold: #f6c945;
+  --jojo-gold-light: #fff1a8;
+  --jojo-purple: #8d35c8;
+  --jojo-purple-dark: #32104f;
+  --jojo-pink: #ed5dca;
+  --paper: #faf9f3;
+  --ink: #171821;
+  --shadow: 0 24px 60px rgba(34, 17, 65, 0.20);
+  --sans: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #e6e9f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle, rgba(50, 16, 79, 0.11) 1.5px, transparent 1.8px) 0 0 / 19px 19px,
+    radial-gradient(circle at 86% 12%, rgba(237, 93, 202, 0.12), transparent 22%),
+    linear-gradient(145deg, #eef0f5 0%, #fafafa 48%, #e4e8ef 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.32;
+  background:
+    repeating-linear-gradient(115deg, transparent 0 38px, rgba(7, 27, 70, 0.06) 38px 40px),
+    repeating-linear-gradient(65deg, transparent 0 72px, rgba(141, 53, 200, 0.05) 72px 74px);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+::selection {
+  color: white;
+  background: var(--jojo-purple);
+}
