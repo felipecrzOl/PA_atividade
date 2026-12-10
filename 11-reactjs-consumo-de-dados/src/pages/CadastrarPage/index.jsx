@@ -1,5 +1,7 @@
 import { useState } from "react"
 import "./CadastrarPage.css"
+import api from '../../services/api'
+
 
 export default function Cadastrar(){
     const [nome, setNome] = useState('')
@@ -7,7 +9,7 @@ export default function Cadastrar(){
     const [telefone, setTelefone] = useState('')
     const [mensagem, setMensagem] = useState('')
     const [erro, setErro] = useState('')
-
+    
     async function cadastrarCliente(event) {
         //Evita que a página seja recarregada quando mudar os dados.
         event.preventDefault()

@@ -5,11 +5,11 @@ export default function Header(){
     return(
         <>
         <header>
-        <Link to="/">Gestãp SENAI</Link>
+        <Link to="/">Gestão SENAI</Link>
 
         <nav>
-            <NavLink to="/cadastrar">Cadastrar</NavLink>
-            <NavLink tp ="/clientes">Clientes</NavLink>
+            <NavLink to="/cadastrar">cadastrar</NavLink>
+            <NavLink to ="/clientes">clientes</NavLink>
         </nav>
         </header>
         </>
