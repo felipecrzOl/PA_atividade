@@ -3,27 +3,28 @@ import './App.css'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import HomePage from './pages/HomePage'
-import Cadastrar from './pages/CadastrarPage'
+import CadastrarPage from './pages/CadastrarPage'
 import UserPage from './pages/UserPage'
+import PaginaNaoEncontrada from './pages/PaginaNaoEncontrada'
 
 
-function App() {
+function App() {  
   
   return (
-    <>
     <BrowserRouter>
-    <Header />
-    <main>
+    <div className="app-shell">
+      <Header />
+      <main className="app-main">
       <Routes>
         <Route path='/' element ={<HomePage />}/>
-        <Route path='/cadastrar' element ={<Cadastrar />}/>
+        <Route path='/cadastrar' element ={<CadastrarPage />}/>
         <Route path='/clientes' element ={<UserPage />}/>
         <Route path='*' element={<PaginaNaoEncontrada />}/>
       </Routes>
-    </main>
-    <Footer />
+      </main>
+      <Footer />
+    </div>
     </BrowserRouter>
-    </>
   )
 }
 

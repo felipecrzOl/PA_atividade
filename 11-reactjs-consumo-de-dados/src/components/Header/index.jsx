@@ -3,15 +3,19 @@ import "./Header.css"
 
 export default function Header(){
     return(
-        <>
-        <header>
-        <Link to="/">Gestão SENAI</Link>
+        <header className="site-header">
+            <Link className="brand" to="/" aria-label="Ir para a página inicial">
+                <span className="brand-mark">S</span>
+                <span>
+                    <strong>Gestão</strong>
+                    <small>SENAI</small>
+                </span>
+            </Link>
 
-        <nav>
-            <NavLink to="/cadastrar">cadastrar</NavLink>
-            <NavLink to ="/clientes">clientes</NavLink>
-        </nav>
+            <nav className="main-nav" aria-label="Navegação principal">
+                <NavLink to="/cadastrar">Cadastrar</NavLink>
+                <NavLink to="/clientes">Clientes</NavLink>
+            </nav>
         </header>
-        </>
     )
 }

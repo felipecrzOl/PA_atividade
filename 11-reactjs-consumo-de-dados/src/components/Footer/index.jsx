@@ -5,9 +5,9 @@ export default function Footer(){
 
     return(
         <>
-        <footer>
-        <p>&copy; {anoAtual} Todos os direitos reservados.</p>
-        <p>SENAI - Bahia</p>
+        <footer className="site-footer">
+        <p>&copy; {anoAtual} <strong>SENAI Bahia</strong></p>
+        <p>Gestão de clientes</p>
         </footer>
         </>
     )

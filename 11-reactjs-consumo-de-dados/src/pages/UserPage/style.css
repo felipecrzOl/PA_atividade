@@ -1,0 +1,92 @@
+.usuarios-page {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.usuarios-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.usuario-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e5e9f1;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(32, 45, 78, 0.05);
+  transition: 0.2s ease;
+}
+
+.usuario-card:hover {
+  transform: translateY(-2px);
+  border-color: #d8dee9;
+  box-shadow: 0 14px 32px rgba(32, 45, 78, 0.08);
+}
+
+.usuario-avatar {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #fff0f1;
+  color: #cf2d3a;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.usuario-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+}
+
+.usuario-info strong {
+  overflow: hidden;
+  color: #242d3e;
+  font-size: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.usuario-info span {
+  overflow: hidden;
+  color: #818a9b;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.estado-lista {
+  margin: 0;
+  padding: 32px;
+  border: 1px dashed #dce2ec;
+  border-radius: 16px;
+  background: #fff;
+  color: #7b8497;
+  text-align: center;
+}
+
+.estado-lista.erro {
+  border-style: solid;
+  border-color: #ffd2d6;
+  color: #b42332;
+  background: #fff6f7;
+}
+
+@media (max-width: 680px) {
+  .usuarios-lista {
+    grid-template-columns: 1fr;
+  }
+}
