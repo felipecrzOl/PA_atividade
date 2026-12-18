@@ -27,7 +27,7 @@ const port = 5000
 // CADASTRAR UM NOVO USUÁRIO.
 api.post('/usuarios', async (req, res) => {
     try {
-        const { nome, idade, email, telefone } = req.body
+        const { nome,sobrenome, idade, email, telefone } = req.body
         await Usuarios.create({ nome,sobrenome, idade, email, telefone })
         res.status(201).json({ mensagem: 'Usuário cadastrado com sucessso!' })
     } catch (erro) {

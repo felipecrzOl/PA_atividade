@@ -17,8 +17,9 @@ export default function CadastrarPage() {
     setErro('')
 
     try {
-      await api.post('/usuarios', { nome, idade, email, telefone })
+      await api.post('/usuarios', { nome, sobrenome, idade, email, telefone })
       setNome('')
+      setSobrenome('')
       setIdade('')
       setEmail('')
       setTelefone('')
@@ -53,7 +54,7 @@ export default function CadastrarPage() {
         autoComplete='last name'
         id='sobrenome'
         onChange={event => setSobrenome(event.target.value)}
-        placeholder='Silva de Jesus'
+        placeholder='Ex.: Silva de Jesus'
         required
         value={sobrenome}
         />
@@ -62,7 +63,7 @@ export default function CadastrarPage() {
         <input autoComplete='idade'
         id='age'
         onChange={event => setIdade(event.target.value)}
-        placeholder='34'
+        placeholder='Ex.: 34'
         required
         value={idade}
         />

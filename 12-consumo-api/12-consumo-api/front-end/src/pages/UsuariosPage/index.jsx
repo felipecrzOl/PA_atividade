@@ -35,7 +35,8 @@ export default function UsuariosPage() {
                 {usuario.nome?.charAt(0).toUpperCase()}
               </span>
               <div className='usuario-info'>
-                <strong>{usuario.nome}</strong>
+                <strong>{usuario.nome} {usuario.sobrenome}</strong>
+                <strong>Idade: {usuario.idade}</strong>
                 <a href={`mailto:${usuario.email}`}>{usuario.email}</a>
               </div>
               <a className='usuario-telefone' href={`tel:${usuario.telefone?.replace(/[^\d+]/g, '')}`}>
